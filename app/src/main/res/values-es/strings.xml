@@ -374,4 +374,111 @@
     <string name="advanced_hint_title">Pista avanzada</string>
     <string name="advanced_hint_summary">Un sistema de pistas experimental</string>
     <string name="font_size_automatic">Automático</string>
+
+    <!-- Sudoku BR -->
+    <string name="game_load_error">No se pudo cargar la partida</string>
+    <string name="game_save_error">No se pudo guardar la partida</string>
+    <string name="generation_save_error_title">No se pudo guardar el sudoku</string>
+    <string name="generation_save_error_message">El sudoku está listo, pero no se pudo guardar</string>
+    <string name="generation_retry">Reintentar</string>
+    <string name="generation_saved_progress">Los sudokus ya añadidos a la carpeta se conservarán</string>
+    <string name="about_upstream_subtitle">Proyecto original de kaajjo</string>
+    <string name="about_privacy_title">Privacidad</string>
+    <string name="about_privacy_subtitle">Política de privacidad</string>
+    <string name="about_license_notice">Esta aplicación es software libre con licencia GNU GPL v3 y está basada en LibreSudoku, de kaajjo. El código fuente completo está disponible en GitHub.</string>
+    <string name="hint_ad_title">Conseguir una pista</string>
+    <string name="hint_ad_text">Mira un vídeo corto para desbloquear esta pista. Después, toca una celda para ver el número.</string>
+    <string name="hint_ad_watch">Ver vídeo</string>
+    <string name="remove_ads_title">Quitar anuncios</string>
+    <string name="remove_ads_price">%1$s por semana. Cancela cuando quieras en Google Play.</string>
+    <string name="ads_removed_title">Anuncios eliminados</string>
+    <string name="ads_removed_manage">Gestionar suscripción</string>
+    <string name="restore_purchase">Restaurar compra</string>
+    <string name="second_chance_title">Fin del juego</string>
+    <string name="second_chance_text">Has cometido %1$d errores y has perdido esta partida. ¿Quieres una segunda oportunidad?</string>
+    <string name="second_chance_accept">Segunda oportunidad</string>
+    <string name="second_chance_decline">Nueva partida</string>
+    <string name="second_chance_unavailable">No hay ningún vídeo disponible ahora. Comprueba tu conexión.</string>
+    <string name="hint_limit_reached">Puedes usar hasta %1$d pistas por partida.</string>
+    <string name="ad_unavailable">No hay ningún vídeo disponible ahora. Comprueba tu conexión e inténtalo de nuevo.</string>
+    <string name="home_headline_a">"Un pequeño ejercicio "</string>
+    <string name="home_headline_b">mental?</string>
+    <string name="home_in_progress">En curso</string>
+    <string name="home_filled_time">%1$d%% completado • %2$s</string>
+    <string name="game_title">Sudoku</string>
+    <string name="game_percent_done">%1$d%% completado</string>
+    <string name="game_tool_undo">Deshacer</string>
+    <string name="game_tool_hint">Pista</string>
+    <string name="game_tool_notes">Notas</string>
+    <string name="game_tool_erase">Borrar</string>
+    <string name="how_to_play_title">Cómo jugar</string>
+    <string name="how_to_play_help">Cómo jugar</string>
+    <string name="how_to_play_previous">Anterior</string>
+    <string name="how_to_play_next">Siguiente</string>
+    <string name="how_to_play_done">Terminar</string>
+    <string name="how_to_play_row">Fila</string>
+    <string name="how_to_play_column">Columna</string>
+    <string name="how_to_play_block">Bloque 3x3</string>
+    <string name="how_to_play_goal_title">El objetivo</string>
+    <string name="how_to_play_goal_text">Rellena la cuadrícula 9x9 para que cada fila, cada columna y cada bloque 3x3 contenga los números del 1 al 9, sin repetir.</string>
+    <string name="how_to_play_select_title">Escribe un número</string>
+    <string name="how_to_play_select_text">Toca una celda vacía y luego toca el número para rellenarla.</string>
+    <string name="how_to_play_lock_title">Varios números iguales</string>
+    <string name="how_to_play_lock_text">Mantén pulsado un número para fijarlo. Después solo tienes que tocar las celdas para rellenarlas con él, una tras otra.</string>
+    <string name="how_to_play_notes_title">Anotaciones</string>
+    <string name="how_to_play_notes_text">Toca el lápiz para activar las anotaciones. Los números que toques aparecerán pequeños en la celda, como recordatorio de los candidatos.</string>
+    <string name="how_to_play_erase_title">Borrar</string>
+    <string name="how_to_play_erase_text">Toca la goma y luego la celda para borrar su número o sus anotaciones.</string>
+    <string name="how_to_play_rules_title">Errores, pistas y anuncios</string>
+    <string name="how_to_play_rule_mistakes_title">Errores</string>
+    <string name="how_to_play_rule_mistakes_text">Puedes equivocarte hasta 3 veces por partida. El número incorrecto aparece en rojo.</string>
+    <string name="how_to_play_rule_second_chance_title">Segunda oportunidad</string>
+    <string name="how_to_play_rule_second_chance_text">Al llegar al tercer error, mira un vídeo corto para seguir jugando. Puedes usarla hasta 4 veces por partida.</string>
+    <string name="how_to_play_rule_hints_title">Pistas</string>
+    <string name="how_to_play_rule_hints_text">Toca la bombilla para revelar una celda. Cada pista se desbloquea al ver un vídeo, hasta 3 por partida.</string>
+    <string name="how_to_play_rule_ads_title">Sin anuncios</string>
+    <string name="how_to_play_rule_ads_text">En Más, suscríbete para jugar sin anuncios y usar pistas y segunda oportunidad al instante.</string>
+    <string name="stats_title_a">"Tus "</string>
+    <string name="stats_title_b">Estadísticas</string>
+    <string name="stats_subtitle">Sigue tu evolución ✨</string>
+    <string name="stats_history">Historial de partidas</string>
+    <string name="stats_games">Partidas</string>
+    <string name="stats_wins">Victorias</string>
+    <string name="stats_record">Récord</string>
+    <string name="stats_by_level">Victorias por nivel</string>
+    <string name="more_title_a">"Todo lo "</string>
+    <string name="more_title_b">demás</string>
+    <string name="more_subtitle">Ajustes, ayuda y tu Sudoku BR</string>
+    <string name="vp_unit">VP</string>
+    <string name="vp_total">VP total</string>
+    <string name="vp_earned">VP ganados</string>
+    <string name="level_label">Nivel %1$d</string>
+    <string name="level_short">Niv %1$d</string>
+    <string name="level_progress_title">Progresión de habilidad</string>
+    <string name="level_to_next">Faltan %1$d VP para el nivel %2$d</string>
+    <string name="victory_title">¡Felicidades!</string>
+    <string name="victory_subtitle">Has completado el desafío</string>
+    <string name="victory_time">Tiempo</string>
+    <string name="victory_hints">Pistas</string>
+    <string name="victory_level">Nivel</string>
+    <string name="defeat_title">Fin del juego</string>
+    <string name="home_hello">Hola,</string>
+    <string name="home_greeting">¡Hola, %1$s!</string>
+    <string name="home_default_name">jugador</string>
+    <string name="home_edit_name">Cambiar nombre</string>
+    <string name="home_name_dialog_title">¿Cómo podemos llamarte?</string>
+    <string name="home_name_dialog_hint">Tu nombre</string>
+    <string name="game_paused_title">Juego en pausa</string>
+    <string name="game_paused_resume">Continuar</string>
+    <string name="hint_armed_message">¡Pista lista! Toca una celda para ver el número.</string>
+    <string name="mistakes_short">Errores %1$d/%2$d</string>
+    <string-array name="level_names">
+        <item>Principiante</item>
+        <item>Curioso</item>
+        <item>Aprendiz</item>
+        <item>Estratega</item>
+        <item>Maestro de la Lógica</item>
+        <item>Maestro del Sudoku</item>
+        <item>Leyenda del Sudoku</item>
+    </string-array>
 </resources>

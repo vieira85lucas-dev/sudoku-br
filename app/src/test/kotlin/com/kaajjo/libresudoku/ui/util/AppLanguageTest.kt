@@ -31,10 +31,19 @@ class AppLanguageTest {
     }
 
     @Test
-    fun `the language list has only Portuguese and English and no follow-the-phone option`() {
+    fun `the language list has Portuguese Spanish and English and no follow-the-phone option`() {
         val langs = getLangs(ApplicationProvider.getApplicationContext<Context>())
-        assertEquals(listOf("pt-BR", "en"), langs.keys.toList())
+        assertEquals(listOf("pt-BR", "es", "en"), langs.keys.toList())
         assertFalse(langs.containsKey(""))
+    }
+
+    @Test
+    fun `a Spanish phone gets Spanish and every other phone gets Brazilian Portuguese`() {
+        assertEquals("es", defaultLanguageTagFor("es"))
+        assertEquals("pt-BR", defaultLanguageTagFor("pt"))
+        assertEquals("pt-BR", defaultLanguageTagFor("en"))
+        assertEquals("pt-BR", defaultLanguageTagFor("fr"))
+        assertEquals("pt-BR", defaultLanguageTagFor(null))
     }
 
     @Test

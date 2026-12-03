@@ -34,6 +34,8 @@ android {
         targetSdk = 36
         versionCode = appVersionCode
         versionName = "1.0.0"
+        // Mantem so os idiomas do app (e os das bibliotecas) para diminuir o tamanho do download.
+        resourceConfigurations += listOf("pt", "es", "en")
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
         vectorDrawables {
@@ -64,6 +66,7 @@ android {
             buildConfigField("String", "ADMOB_INTERSTITIAL_ID", "\"${if (useTestAds) testInterstitialId else admobInterstitialId}\"")
             buildConfigField("String", "ADMOB_REWARDED_ID", "\"${if (useTestAds) testRewardedId else admobRewardedId}\"")
             isMinifyEnabled = true
+            isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
     }

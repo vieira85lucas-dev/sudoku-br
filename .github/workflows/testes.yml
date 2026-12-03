@@ -1,0 +1,19 @@
+name: Testes da branch
+
+on:
+  push:
+    branches: [otimizacao]
+
+jobs:
+  testes:
+    name: Testes unitarios
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          java-version: 17
+          distribution: temurin
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Rodar testes unitarios
+        run: ./gradlew :app:testDebugUnitTest

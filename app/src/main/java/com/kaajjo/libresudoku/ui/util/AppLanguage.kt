@@ -22,11 +22,20 @@ private const val USER_CHOSE_LANGUAGE = "user_chose_language"
 internal fun shouldApplyDefaultLanguage(userChose: Boolean, currentTag: String): Boolean =
     !userChose && currentTag.isEmpty()
 
-/** Chamado ao iniciar o app: poe o app em portugues do Brasil em qualquer celular. */
+private const val SPANISH_LANGUAGE_TAG = "es"
+
+/** Celular em espanhol abre o app em espanhol; qualquer outro abre em portugues do Brasil. */
+internal fun defaultLanguageTagFor(systemLanguage: String?): String =
+    if (systemLanguage == SPANISH_LANGUAGE_TAG) SPANISH_LANGUAGE_TAG else DEFAULT_LANGUAGE_TAG
+
+/** Chamado ao iniciar o app: espanhol em celular em espanhol, portugues do Brasil nos demais. */
 fun applyDefaultLanguage(context: Context) {
     val prefs = context.getSharedPreferences(LANGUAGE_PREFS, Context.MODE_PRIVATE)
     if (shouldApplyDefaultLanguage(prefs.getBoolean(USER_CHOSE_LANGUAGE, false), getCurrentLocaleTag())) {
-        AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(DEFAULT_LANGUAGE_TAG))
+        val systemLanguage = LocaleListCompat.getAdjustedDefault()[0]?.language
+        AppCompatDelegate.setApplicationLocales(
+            LocaleListCompat.forLanguageTags(defaultLanguageTagFor(systemLanguage))
+        )
     }
 }
 
@@ -75,8 +84,9 @@ fun getLangs(context: Context): Map<String, String> {
         eventType = parser.next()
     }
 
-    // Portugues primeiro; sem a opcao "Padrao" (seguir o idioma do celular).
-    langs.sortWith(compareBy({ it.first != DEFAULT_LANGUAGE_TAG }, { it.second }))
+    // Portugues primeiro, depois espanhol e ingles; sem a opcao "Padrao" (seguir o idioma do celular).
+    val order = listOf(DEFAULT_LANGUAGE_TAG, SPANISH_LANGUAGE_TAG)
+    langs.sortWith(compareBy({ order.indexOf(it.first).let { i -> if (i < 0) order.size else i } }, { it.second }))
 
     return langs.toMap()
 }
