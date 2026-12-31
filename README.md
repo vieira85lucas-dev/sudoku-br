@@ -10,7 +10,7 @@ Como a GPL-3.0 exige, o código-fonte completo de cada versão publicada deste a
 
 ### O que foi alterado em relação ao original
 
-- Nome do aplicativo, identificador do pacote (`dev.vieira85lucas.sudokubr`) e numeração de versões.
+- Nome do aplicativo, identificador do pacote (`com.vitepiapps.sudokubr`) e numeração de versões.
 - Tela "Sobre": removidos os dados de doação e os links de comunidade do autor original; adicionados o crédito ao projeto original, a política de privacidade e o aviso de licença.
 - Tela de erro: removido o link para o canal do autor original.
 - Textos da loja e documentação em português do Brasil.

@@ -1,7 +1,7 @@
 # Publicar o Sudoku BR como app novo na conta da organização
 
 Caminho escolhido: criar um app novo no Play Console da organização, com um nome de pacote novo.
-O app atual (`dev.vieira85lucas.sudokubr`) fica na conta pessoal e não é usado.
+O app antigo (`dev.vieira85lucas.sudokubr`) fica na conta pessoal e não é usado. O app novo usa o pacote `com.vitepiapps.sudokubr`.
 
 Branch com o código pronto: `monetizacao` (inclui tudo da `otimizacao` e os anúncios novos).
 

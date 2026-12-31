@@ -32,7 +32,7 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "dev.vieira85lucas.sudokubr"
+        applicationId = "com.vitepiapps.sudokubr"
         minSdk = 26
         targetSdk = 36
         versionCode = appVersionCode
