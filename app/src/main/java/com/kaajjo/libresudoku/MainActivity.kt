@@ -69,6 +69,16 @@ class MainActivity : AppCompatActivity() {
     @Inject
     lateinit var billingManager: BillingManager
 
+    override fun onStart() {
+        super.onStart()
+        adsManager.onAppForegrounded(this)
+    }
+
+    override fun onStop() {
+        super.onStop()
+        adsManager.onAppBackgrounded()
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         WindowCompat.setDecorFitsSystemWindows(window, false)

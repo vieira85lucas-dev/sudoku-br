@@ -2,7 +2,7 @@ name: Testes da branch
 
 on:
   push:
-    branches: [otimizacao]
+    branches: [otimizacao, monetizacao]
 
 jobs:
   testes:

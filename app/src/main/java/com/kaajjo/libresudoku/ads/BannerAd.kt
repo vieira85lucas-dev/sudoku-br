@@ -23,7 +23,7 @@ val LocalAdsManager = staticCompositionLocalOf<AdsManager?> { null }
 
 /** Banner adaptativo fixo. Nao ocupa espaco quando os anuncios estao desligados. */
 @Composable
-fun BannerAd(modifier: Modifier = Modifier) {
+fun BannerAd(modifier: Modifier = Modifier, withNavigationBarPadding: Boolean = true) {
     val adsManager = LocalAdsManager.current ?: return
     val enabled by adsManager.adsEnabled.collectAsState()
     if (!enabled) return
@@ -43,7 +43,8 @@ fun BannerAd(modifier: Modifier = Modifier) {
     DisposableEffect(adView) {
         onDispose { adView.destroy() }
     }
-    Box(modifier = modifier.fillMaxWidth().navigationBarsPadding()) {
+    val boxModifier = if (withNavigationBarPadding) modifier.fillMaxWidth().navigationBarsPadding() else modifier.fillMaxWidth()
+    Box(modifier = boxModifier) {
         AndroidView(factory = { adView })
     }
 }

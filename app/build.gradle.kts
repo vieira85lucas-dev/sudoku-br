@@ -14,11 +14,14 @@ val admobAppId = "ca-app-pub-8136331239459607~3825484269"
 val admobBannerId = "ca-app-pub-8136331239459607/8582986927"
 val admobInterstitialId = "ca-app-pub-8136331239459607/8709437444"
 val admobRewardedId = "ca-app-pub-8136331239459607/3457110761"
+// Bloco de "Abertura do app" (App Open). Crie no AdMob e cole aqui; em branco, o anuncio de abertura fica desligado.
+val admobAppOpenId = ""
 
 // Blocos de teste do Google. O debug sempre os usa; o release so com -PtestAds=true (teste fechado).
 val testBannerId = "ca-app-pub-3940256099942544/9214589741"
 val testInterstitialId = "ca-app-pub-3940256099942544/1033173712"
 val testRewardedId = "ca-app-pub-3940256099942544/5224354917"
+val testAppOpenId = "ca-app-pub-3940256099942544/9257395921"
 val useTestAds = providers.gradleProperty("testAds").orNull == "true"
 // A Play exige versionCode crescente a cada envio; o CI passa -PversionCode=<numero da execucao>.
 val appVersionCode = providers.gradleProperty("versionCode").orNull?.toIntOrNull() ?: 1
@@ -60,11 +63,13 @@ android {
             buildConfigField("String", "ADMOB_BANNER_ID", "\"$testBannerId\"")
             buildConfigField("String", "ADMOB_INTERSTITIAL_ID", "\"$testInterstitialId\"")
             buildConfigField("String", "ADMOB_REWARDED_ID", "\"$testRewardedId\"")
+            buildConfigField("String", "ADMOB_APP_OPEN_ID", "\"$testAppOpenId\"")
         }
         release {
             buildConfigField("String", "ADMOB_BANNER_ID", "\"${if (useTestAds) testBannerId else admobBannerId}\"")
             buildConfigField("String", "ADMOB_INTERSTITIAL_ID", "\"${if (useTestAds) testInterstitialId else admobInterstitialId}\"")
             buildConfigField("String", "ADMOB_REWARDED_ID", "\"${if (useTestAds) testRewardedId else admobRewardedId}\"")
+            buildConfigField("String", "ADMOB_APP_OPEN_ID", "\"${if (useTestAds) testAppOpenId else admobAppOpenId}\"")
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")

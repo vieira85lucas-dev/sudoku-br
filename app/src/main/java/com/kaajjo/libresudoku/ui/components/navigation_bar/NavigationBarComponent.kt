@@ -24,6 +24,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.navigation.NavController
 import com.kaajjo.libresudoku.NavGraphs
+import com.kaajjo.libresudoku.ads.BannerAd
 import com.kaajjo.libresudoku.appCurrentDestinationAsState
 import com.kaajjo.libresudoku.startAppDestination
 import com.ramcosta.composedestinations.utils.toDestinationsNavigator
@@ -44,6 +45,10 @@ fun NavigationBarComponent(
 
     if (isVisible) {
         Column(modifier = Modifier.background(MaterialTheme.colorScheme.surface)) {
+            // Banner so na tela inicial; o bloco some sozinho para quem assinou ou nao deu consentimento.
+            if (currentDestination == NavigationBarDestination.Home.direction) {
+                BannerAd(withNavigationBarPadding = false)
+            }
             HorizontalDivider(thickness = 2.dp, color = MaterialTheme.colorScheme.outline)
             Row(
                 modifier = Modifier
